@@ -1,0 +1,9 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/jpan11964/fifa19-jp/releases/download/v1.0.1/FIFA19-JP-1.0.1.apk",
+  "apkSize": 145192431,
+  "sha256": "44fab00ad88178fbb4fcb9f7b35ef48cc476d9a9205fe68fb05fad0f22e0429e",
+  "notes_th": "- สำหรับผู้ที่เจอปัญหาแขน ขา หรือเสื้อของนักเตะหลุดออกจากกัน บนเครื่อง Snapdragon (GPU Adreno) เท่านั้น หากไม่มีปัญหานี้ ยังไม่ต้องอัปเดตก็ได้\n- เพิ่มการแจ้งอัปเดตในแอปและปุ่มตรวจสอบอัปเดต",
+  "notes_en": "- Only for players whose footballers have arms, legs or shirts coming apart on Snapdragon phones (Adreno GPU). Without this problem you do not need to update yet\n- Added the update notice and the check button in the app"
+}
